@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1180" viewBox="0 0 1760 1180" font-family="DejaVu Sans, Arial, sans-serif">
+<defs>
+<marker id="a" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#0f766e"/></marker>
+<marker id="b" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#94a3b8"/></marker>
+<filter id="sh" x="-5%" y="-8%" width="110%" height="124%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="1760" height="1180" fill="#faf9f7"/>
+<text x="56" y="64" font-size="35" font-weight="700" fill="#1c1a18">PS2 — location and dimensional conformance against CAD</text>
+<text x="56" y="98" font-size="19" fill="#6b7280">Presence is detection. Location and dimension are metrology: every number must carry a unit and an uncertainty.</text>
+<line x1="56" y1="118" x2="1704" y2="118" stroke="#e5e1dc" stroke-width="2"/>
+
+<!-- offline lane -->
+<g filter="url(#sh)"><rect x="56" y="146" width="470" height="486" rx="13" fill="#ffffff" stroke="#d6d3d1"/></g>
+<rect x="56" y="146" width="470" height="46" rx="13" fill="#0f766e"/><rect x="56" y="176" width="470" height="16" fill="#0f766e"/>
+<text x="80" y="177" font-size="19" font-weight="700" fill="#fff">OFFLINE — once per CAD revision</text>
+<text x="80" y="232" font-size="22" font-weight="700" fill="#1c1a18">L1  Recipe builder</text>
+<g font-size="16" fill="#374151">
+<text x="80" y="268">CAD (STEP / JT + PMI)</text>
+<text x="80" y="300">• tessellate, render the nominal view</text>
+<text x="80" y="328">• emit RGB + stencil mask + <tspan font-weight="700">depth</tspan> + <tspan font-weight="700">normals</tspan></text>
+<text x="80" y="356">• per part: 3-D bbox, principal axes,</text>
+<text x="100" y="380">datum features — cylinder axes, planes,</text>
+<text x="100" y="404">hole centres</text>
+<text x="80" y="436">• read GD&amp;T / PMI → tolerance per</text>
+<text x="100" y="460">characteristic</text>
+<text x="80" y="492">• <tspan font-weight="700">validity cone</tspan> per characteristic: the</text>
+<text x="100" y="516">viewing angles at which it is measurable</text>
+</g>
+<g filter="url(#sh)"><rect x="80" y="540" width="422" height="68" rx="9" fill="#f0fdfa" stroke="#5eead4"/></g>
+<text x="100" y="568" font-size="17" font-weight="700" fill="#0f766e">inspection recipe</text>
+<text x="100" y="592" font-size="15" fill="#0d9488">versioned and locked to a CAD revision hash</text>
+
+<!-- online lane -->
+<g filter="url(#sh)"><rect x="572" y="146" width="560" height="866" rx="13" fill="#ffffff" stroke="#d6d3d1"/></g>
+<rect x="572" y="146" width="560" height="46" rx="13" fill="#1c1a18"/><rect x="572" y="176" width="560" height="16" fill="#1c1a18"/>
+<text x="596" y="177" font-size="19" font-weight="700" fill="#fff">ONLINE — per unit</text>
+
+<g font-size="16">
+<rect x="596" y="214" width="512" height="104" rx="10" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="616" y="244" font-size="19" font-weight="700" fill="#1c1a18">L0  Acquisition</text>
+<text x="616" y="272" fill="#4b5563">calibrated camera, fixtured part, diffuse +</text>
+<text x="616" y="296" fill="#4b5563">cross-polarised light, on-fixture scale artefact</text>
+
+<rect x="596" y="336" width="512" height="128" rx="10" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="616" y="366" font-size="19" font-weight="700" fill="#1c1a18">L2  Assembly pose  (6-DoF)</text>
+<text x="616" y="394" fill="#4b5563">edge-based render-and-compare + PnP,</text>
+<text x="616" y="418" fill="#4b5563">refined by robust point-to-line ICP on se(3)</text>
+<text x="616" y="446" font-size="15" fill="#b45309">gate: high residual ⇒ re-fixture, NOT a bad part</text>
+
+<rect x="596" y="482" width="512" height="128" rx="10" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="616" y="512" font-size="19" font-weight="700" fill="#1c1a18">L3  Part localisation</text>
+<text x="616" y="540" fill="#4b5563">2-D sub-pixel contour alignment (Δx, Δy, Δθ, Δs)</text>
+<text x="616" y="564" fill="#4b5563">3-D ICP of the part mesh onto the depth segment</text>
+<text x="616" y="592" font-size="15" fill="#0f766e">deviations expressed in the DATUM frame</text>
+
+<rect x="596" y="628" width="512" height="128" rx="10" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="616" y="658" font-size="19" font-weight="700" fill="#1c1a18">L4  Feature metrology</text>
+<text x="616" y="686" fill="#4b5563">Devernay / Steger sub-pixel edges → RANSAC fits</text>
+<text x="616" y="710" fill="#4b5563">circles → Ø  ·  lines → across-flats  ·  planes → standoff</text>
+<text x="616" y="738" font-size="15" fill="#0f766e">pixels → mm via L0 calibration and L2 depth</text>
+
+<rect x="596" y="774" width="512" height="128" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+<text x="616" y="804" font-size="19" font-weight="700" fill="#9a3412">L5  Conformance  (guard-banded)</text>
+<text x="616" y="832" fill="#7c2d12">deviation = measured − nominal, + GUM uncertainty U</text>
+<text x="616" y="858" fill="#7c2d12">accept |d|+U ≤ T    reject |d|−U &gt; T    else INCONCLUSIVE</text>
+<text x="616" y="884" font-size="15" fill="#9a3412">ISO 14253-1 — the metrological analogue of PS1's UNCERTAIN</text>
+
+<rect x="596" y="920" width="512" height="72" rx="10" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="616" y="950" font-size="19" font-weight="700" fill="#1c1a18">L6  Report, SPC, next-best-view</text>
+<text x="616" y="976" fill="#4b5563">deviation heat-map · per-characteristic table · MES write-back</text>
+</g>
+
+<!-- right column -->
+<g filter="url(#sh)"><rect x="1178" y="146" width="526" height="410" rx="13" fill="#ffffff" stroke="#d6d3d1"/></g>
+<rect x="1178" y="146" width="526" height="46" rx="13" fill="#b45309"/><rect x="1178" y="176" width="526" height="16" fill="#b45309"/>
+<text x="1202" y="177" font-size="17.5" font-weight="700" fill="#fff">WHAT EACH SENSING SETUP CAN HONESTLY DELIVER</text>
+<g font-size="15.5" fill="#374151">
+<text x="1202" y="222" font-weight="700" fill="#1c1a18">A · single uncalibrated photo  (the PS1 input)</text>
+<text x="1216" y="246">relative position only, ratios only — not traceable</text>
+<text x="1202" y="288" font-weight="700" fill="#1c1a18">B · calibrated mono + known part plane</text>
+<text x="1216" y="312">in-plane mm via homography — 0.1 to 0.3 mm</text>
+<text x="1202" y="354" font-weight="700" fill="#1c1a18">C · calibrated mono + CAD 6-DoF pose</text>
+<text x="1216" y="378">full 3-D from silhouette features — 0.2 to 0.8 mm</text>
+<text x="1202" y="420" font-weight="700" fill="#1c1a18">D · stereo / structured light / laser profile</text>
+<text x="1216" y="444">full 3-D incl. depth direction — 10 to 100 µm</text>
+</g>
+<rect x="1202" y="470" width="478" height="66" rx="9" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="1222" y="496" font-size="16" font-weight="700" fill="#92400e">Target: C for every part,</text>
+<text x="1222" y="520" font-size="16" fill="#b45309">D wherever the tolerance is tighter than ~0.3 mm</text>
+
+<g filter="url(#sh)"><rect x="1178" y="586" width="526" height="426" rx="13" fill="#ffffff" stroke="#d6d3d1"/></g>
+<rect x="1178" y="586" width="526" height="46" rx="13" fill="#0f766e"/><rect x="1178" y="616" width="526" height="16" fill="#0f766e"/>
+<text x="1202" y="617" font-size="19" font-weight="700" fill="#fff">REUSED DIRECTLY FROM THE PS1 BUILD</text>
+<g font-size="15.5">
+<text x="1202" y="664" fill="#1c1a18" font-weight="700">stencil part indexing</text><text x="1202" y="686" fill="#6b7280">→ the recipe backbone, unchanged</text>
+<text x="1202" y="722" fill="#1c1a18" font-weight="700">observability analysis</text><text x="1202" y="744" fill="#6b7280">→ extended to "measurable", with validity cones</text>
+<text x="1202" y="780" fill="#1c1a18" font-weight="700">multi-scale ECC registration</text><text x="1202" y="802" fill="#6b7280">→ initialiser for the 6-DoF pose solve</text>
+<text x="1202" y="838" fill="#1c1a18" font-weight="700">per-part local contour search</text><text x="1202" y="860" fill="#6b7280">→ already emits (Δx, Δy): this IS the measurement</text>
+<text x="1202" y="896" fill="#1c1a18" font-weight="700">UNCERTAIN state + fusion</text><text x="1202" y="918" fill="#6b7280">→ becomes the guard-banded conformance decision</text>
+</g>
+<rect x="1202" y="938" width="478" height="54" rx="9" fill="#f0fdfa" stroke="#5eead4"/>
+<text x="1222" y="962" font-size="15.5" fill="#0f766e">The step from PS1 to PS2 is calibration and</text>
+<text x="1222" y="984" font-size="15.5" fill="#0f766e">uncertainty, not a new pipeline.</text>
+
+<line x1="526" y1="574" x2="560" y2="574" stroke="#0f766e" stroke-width="2.6"/>
+<line x1="560" y1="574" x2="560" y2="400" stroke="#0f766e" stroke-width="2.6"/>
+<line x1="560" y1="400" x2="590" y2="400" stroke="#0f766e" stroke-width="2.6" marker-end="url(#a)"/>
+<line x1="852" y1="318" x2="852" y2="330" stroke="#94a3b8" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="852" y1="464" x2="852" y2="476" stroke="#94a3b8" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="852" y1="610" x2="852" y2="622" stroke="#94a3b8" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="852" y1="756" x2="852" y2="768" stroke="#94a3b8" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="852" y1="902" x2="852" y2="914" stroke="#94a3b8" stroke-width="2.4" marker-end="url(#b)"/>
+
+<text x="56" y="1066" font-size="17" font-weight="700" fill="#1c1a18">Error budget sanity check</text>
+<text x="56" y="1096" font-size="16" fill="#4b5563">4032 px across a ~250 mm field ⇒ 62 µm / px. A whole-pixel edge quantises every dimension to 62 µm, and an across-flats measurement built from two</text>
+<text x="56" y="1122" font-size="16" fill="#4b5563">such edges carries ~90 µm of quantisation noise alone. Devernay sub-pixel refinement reaches 0.1–0.2 px ⇒ 6–12 µm, which moves the dominant error off</text>
+<text x="56" y="1148" font-size="16" fill="#4b5563">quantisation and onto calibration and focus — where it can actually be controlled.</text>
+</svg>

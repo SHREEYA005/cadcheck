@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="890" viewBox="0 0 1680 890" font-family="DejaVu Sans, Arial, sans-serif">
+<defs>
+  <marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L9,4 L0,8 z" fill="#64748b"/></marker>
+  <marker id="arg" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L9,4 L0,8 z" fill="#0f766e"/></marker>
+  <filter id="sh" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="1680" height="890" fill="#faf9f7"/>
+<text x="56" y="66" font-size="35" font-weight="700" fill="#1c1a18">CADCheck — PS1 presence-verification pipeline</text>
+<text x="56" y="100" font-size="19" fill="#6b7280">From a CAD view and one photograph to a per-part PRESENT / ABSENT / UNCERTAIN / NOT-OBSERVABLE verdict</text>
+<line x1="56" y1="120" x2="1624" y2="120" stroke="#e5e1dc" stroke-width="2"/>
+
+<!-- inputs -->
+<text x="56" y="162" font-size="16" font-weight="700" fill="#0f766e" letter-spacing="1.6">INPUTS</text>
+<g filter="url(#sh)">
+<rect x="56" y="176" width="232" height="60" rx="9" fill="#fff" stroke="#d6d3d1"/>
+<rect x="56" y="248" width="232" height="60" rx="9" fill="#fff" stroke="#d6d3d1"/>
+<rect x="56" y="320" width="232" height="60" rx="9" fill="#fff" stroke="#d6d3d1"/>
+<rect x="56" y="392" width="232" height="60" rx="9" fill="#fff" stroke="#d6d3d1"/>
+</g>
+<text x="76" y="203" font-size="18" font-weight="600" fill="#1c1a18">CAD render</text><text x="76" y="225" font-size="14" fill="#6b7280">FG_00.png  4032×3024</text>
+<text x="76" y="275" font-size="18" font-weight="600" fill="#1c1a18">Stencil mask</text><text x="76" y="297" font-size="14" fill="#6b7280">Mask_00_00.bmp  id per pixel</text>
+<text x="76" y="347" font-size="18" font-weight="600" fill="#1c1a18">Part map</text><text x="76" y="369" font-size="14" fill="#6b7280">0000.json  32 named parts</text>
+<text x="76" y="419" font-size="18" font-weight="600" fill="#1c1a18">Photograph</text><text x="76" y="441" font-size="14" fill="#6b7280">the unit under inspection</text>
+
+<g filter="url(#sh)"><rect x="56" y="470" width="232" height="60" rx="9" fill="#f0fdfa" stroke="#99f6e4" stroke-dasharray="5 4"/></g>
+<text x="76" y="497" font-size="18" font-weight="600" fill="#0f766e">Golden sample</text><text x="76" y="519" font-size="14" fill="#0d9488">optional — Mode B only</text>
+
+<!-- stages -->
+<g font-size="17">
+<g filter="url(#sh)"><rect x="372" y="176" width="300" height="118" rx="11" fill="#fff" stroke="#d6d3d1"/></g>
+<circle cx="398" cy="204" r="15" fill="#0f766e"/><text x="398" y="210" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="424" y="210" font-size="20" font-weight="700" fill="#1c1a18">Registration</text>
+<text x="392" y="238" fill="#4b5563">multi-scale masked ECC on</text>
+<text x="392" y="260" fill="#4b5563">gradient magnitude → affine</text>
+<text x="392" y="282" font-size="15" fill="#0f766e">structure, not colour, is matched</text>
+
+<g filter="url(#sh)"><rect x="372" y="322" width="300" height="140" rx="11" fill="#fff" stroke="#d6d3d1"/></g>
+<circle cx="398" cy="350" r="15" fill="#0f766e"/><text x="398" y="356" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="424" y="356" font-size="20" font-weight="700" fill="#1c1a18">Observability</text>
+<text x="392" y="384" fill="#4b5563">per part: visible area, largest</text>
+<text x="392" y="406" fill="#4b5563">component, solidity</text>
+<text x="392" y="430" font-size="15" fill="#b45309">19 of 32 parts are hidden in</text>
+<text x="392" y="450" font-size="15" fill="#b45309">this view — never called absent</text>
+
+<g filter="url(#sh)"><rect x="756" y="176" width="320" height="286" rx="11" fill="#fff" stroke="#d6d3d1"/></g>
+<circle cx="782" cy="204" r="15" fill="#0f766e"/><text x="782" y="210" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="808" y="210" font-size="20" font-weight="700" fill="#1c1a18">Evidence cues</text>
+<text x="776" y="240" font-size="15" fill="#6b7280">measured inside the CAD region,</text>
+<text x="776" y="260" font-size="15" fill="#6b7280">normalised by the local surface</text>
+</g>
+<g font-size="15" fill="#374151">
+<text x="782" y="290">• silhouette fit — oriented contour</text>
+<text x="782" y="314">• highlight + Weber contrast</text>
+<text x="782" y="338">• edge density, relative texture</text>
+<text x="782" y="362">• boundary gradient</text>
+<text x="782" y="386">• relative structure energy</text>
+</g>
+<text x="782" y="420" font-size="15" fill="#0f766e">robust median/MAD scales, so one</text>
+<text x="782" y="440" font-size="15" fill="#0f766e">stray edge cannot skew a ratio</text>
+
+<g filter="url(#sh)"><rect x="1160" y="176" width="300" height="140" rx="11" fill="#fff" stroke="#d6d3d1"/></g>
+<circle cx="1186" cy="204" r="15" fill="#0f766e"/><text x="1186" y="210" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1212" y="210" font-size="20" font-weight="700" fill="#1c1a18">Peer normalisation</text>
+<text x="1180" y="240" font-size="15" fill="#4b5563">same class + comparable size</text>
+<text x="1180" y="262" font-size="15" fill="#4b5563">robust z vs. the sibling group</text>
+<text x="1180" y="288" font-size="15" fill="#b45309">two-sided: a scribbled-over part</text>
+<text x="1180" y="306" font-size="15" fill="#b45309">shows too much texture, not too little</text>
+
+<g filter="url(#sh)"><rect x="1160" y="344" width="300" height="118" rx="11" fill="#fff" stroke="#d6d3d1"/></g>
+<circle cx="1186" cy="372" r="15" fill="#0f766e"/><text x="1186" y="378" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1212" y="378" font-size="20" font-weight="700" fill="#1c1a18">Fusion</text>
+<text x="1180" y="406" font-size="15" fill="#4b5563">absolute + relative evidence,</text>
+<text x="1180" y="428" font-size="15" fill="#4b5563">shrunk by statistical power</text>
+<text x="1180" y="450" font-size="15" fill="#4b5563">→ calibrated confidence</text>
+
+<!-- verdicts -->
+<text x="300" y="612" font-size="16" font-weight="700" fill="#0f766e" letter-spacing="1.6">OUTPUT — one verdict per catalogued part</text>
+<g filter="url(#sh)">
+<rect x="56" y="630" width="366" height="92" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+<rect x="446" y="630" width="366" height="92" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+<rect x="836" y="630" width="366" height="92" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+<rect x="1226" y="630" width="398" height="92" rx="10" fill="#f4f4f5" stroke="#d4d4d8"/>
+</g>
+<rect x="76" y="652" width="14" height="48" rx="3" fill="#16a34a"/>
+<rect x="466" y="652" width="14" height="48" rx="3" fill="#dc2626"/>
+<rect x="856" y="652" width="14" height="48" rx="3" fill="#f59e0b"/>
+<rect x="1246" y="652" width="14" height="48" rx="3" fill="#9ca3af"/>
+<text x="104" y="674" font-size="20" font-weight="700" fill="#166534">PRESENT</text>
+<text x="104" y="700" font-size="15" fill="#15803d">appearance consistent with a fitted part</text>
+<text x="494" y="674" font-size="20" font-weight="700" fill="#991b1b">ABSENT</text>
+<text x="494" y="700" font-size="15" fill="#b91c1c">region reads as bare parent surface</text>
+<text x="884" y="674" font-size="20" font-weight="700" fill="#92400e">UNCERTAIN</text>
+<text x="884" y="700" font-size="15" fill="#b45309">escalated to an operator, never guessed</text>
+<text x="1274" y="674" font-size="20" font-weight="700" fill="#3f3f46">NOT OBSERVABLE</text>
+<text x="1274" y="700" font-size="15" fill="#52525b">occluded or out of frustum in this view</text>
+
+<!-- mode B -->
+<g filter="url(#sh)"><rect x="56" y="760" width="1568" height="92" rx="10" fill="#f0fdfa" stroke="#5eead4"/></g>
+<text x="84" y="792" font-size="20" font-weight="700" fill="#0f766e">Mode B — optional golden-reference differential</text>
+<text x="84" y="820" font-size="16" fill="#0d9488">When a verified good unit has been photographed at the same station, it is registered to the image under test and compared per part (SSIM + robust ΔL).</text>
+<text x="84" y="842" font-size="16" fill="#0d9488">The CAD part-map still says where each part is and what it is called; the golden image only sharpens the decision. Mode A remains the general case.</text>
+
+<line x1="288" y1="206" x2="366" y2="206" stroke="#64748b" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="288" y1="278" x2="366" y2="240" stroke="#64748b" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="288" y1="350" x2="366" y2="370" stroke="#64748b" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="288" y1="422" x2="366" y2="240" stroke="#64748b" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="522" y1="294" x2="522" y2="316" stroke="#64748b" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="672" y1="392" x2="750" y2="340" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arg)"/>
+<line x1="1076" y1="280" x2="1154" y2="250" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arg)"/>
+<line x1="1310" y1="316" x2="1310" y2="338" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arg)"/>
+<line x1="1310" y1="462" x2="1310" y2="600" stroke="#0f766e" stroke-width="2.4"/>
+<line x1="1310" y1="600" x2="240" y2="600" stroke="#0f766e" stroke-width="2.4"/>
+<line x1="240" y1="600" x2="240" y2="624" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arg)"/>
+<rect x="150" y="588" width="110" height="26" fill="#faf9f7"/>
+<line x1="172" y1="530" x2="172" y2="786" stroke="#0d9488" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arg)"/>
+</svg>

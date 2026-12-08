@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+# Raw inspection data is not redistributed here - see data/README.md
+data/case*/
+*.bmp

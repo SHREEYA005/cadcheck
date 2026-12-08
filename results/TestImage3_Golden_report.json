@@ -1,0 +1,763 @@
+{
+  "scene": "TestImage3_Golden",
+  "overall": "FAIL",
+  "counts": {
+    "NOT_OBSERVABLE": 18,
+    "PRESENT": 13,
+    "ABSENT": 1
+  },
+  "runtime_s": 32.18,
+  "registration": {
+    "ecc": 0.5173,
+    "quality": "good",
+    "scale_x": 0.9892,
+    "scale_y": 1.0111,
+    "rotation_deg": 0.5671,
+    "tx": 25.5509,
+    "ty": -22.6266
+  },
+  "parts": [
+    {
+      "stencil": 1,
+      "name": "side_cover",
+      "part_class": "side_cover",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 148,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 2,
+      "name": "box",
+      "part_class": "box",
+      "status": "PRESENT",
+      "confidence": 0.8952,
+      "visible_px": 2672860,
+      "observability": "OBSERVABLE",
+      "peers_used": 0,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 0.1777,
+        "edge_density": 0.0286,
+        "rel_texture": 0.1543,
+        "highlight": -0.4175,
+        "weber": -0.1818,
+        "boundary_grad": 0.9665,
+        "non_flat": 0.0485,
+        "chroma_dev": 2.4833,
+        "silhouette_fit": 0.3632,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 3,
+      "name": "slanted_plate",
+      "part_class": "slanted_plate",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 11,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 4,
+      "name": "small_washer_2",
+      "part_class": "small_washer",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 20,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 5,
+      "name": "small_washer_1",
+      "part_class": "small_washer",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 29,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 6,
+      "name": "large_washer_5",
+      "part_class": "large_washer",
+      "status": "PRESENT",
+      "confidence": 0.9357,
+      "visible_px": 13842,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.3252,
+        "edge_density": 0.4428,
+        "rel_texture": 1.2453,
+        "highlight": 6.61,
+        "weber": 0.49,
+        "boundary_grad": 1.4161,
+        "non_flat": 0.8146,
+        "chroma_dev": 0.2698,
+        "silhouette_fit": 1.5,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "weber",
+          -0.33
+        ],
+        [
+          "boundary_grad",
+          0.06
+        ],
+        [
+          "rel_struct",
+          0.87
+        ]
+      ]
+    },
+    {
+      "stencil": 7,
+      "name": "large_washer_4",
+      "part_class": "large_washer",
+      "status": "PRESENT",
+      "confidence": 0.8122,
+      "visible_px": 25266,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 3.5626,
+        "edge_density": 0.4932,
+        "rel_texture": 1.6247,
+        "highlight": 6.492,
+        "weber": 0.828,
+        "boundary_grad": 1.5437,
+        "non_flat": 0.6772,
+        "chroma_dev": 0.8993,
+        "silhouette_fit": 0.9112,
+        "gold_ssim": 0.9999,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.2467,
+        "gold_agreement": 0.889
+      },
+      "top_absence_drivers": [
+        [
+          "silhouette_fit",
+          -2.36
+        ],
+        [
+          "boundary_grad",
+          0.6
+        ],
+        [
+          "highlight",
+          1.62
+        ]
+      ]
+    },
+    {
+      "stencil": 8,
+      "name": "large_washer_3",
+      "part_class": "large_washer",
+      "status": "PRESENT",
+      "confidence": 0.8255,
+      "visible_px": 12405,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 0.9752,
+        "edge_density": 0.3484,
+        "rel_texture": 0.9485,
+        "highlight": 0.978,
+        "weber": 0.2929,
+        "boundary_grad": 1.2331,
+        "non_flat": 0.6843,
+        "chroma_dev": 0.4497,
+        "silhouette_fit": 0.612,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "silhouette_fit",
+          -3.78
+        ],
+        [
+          "highlight",
+          -1.78
+        ],
+        [
+          "weber",
+          -1.2
+        ]
+      ]
+    },
+    {
+      "stencil": 9,
+      "name": "large_washer_2",
+      "part_class": "large_washer",
+      "status": "PRESENT",
+      "confidence": 0.9402,
+      "visible_px": 17029,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 0.8555,
+        "edge_density": 0.3332,
+        "rel_texture": 0.8373,
+        "highlight": 3.5411,
+        "weber": 0.4158,
+        "boundary_grad": 2.6549,
+        "non_flat": 0.7038,
+        "chroma_dev": 2.575,
+        "silhouette_fit": 1.5,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "rel_struct",
+          -1.59
+        ],
+        [
+          "rel_texture",
+          -1.34
+        ],
+        [
+          "edge_density",
+          -0.77
+        ]
+      ]
+    },
+    {
+      "stencil": 10,
+      "name": "large_washer_1",
+      "part_class": "large_washer",
+      "status": "PRESENT",
+      "confidence": 0.928,
+      "visible_px": 23451,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.2135,
+        "edge_density": 0.334,
+        "rel_texture": 1.0172,
+        "highlight": 3.2761,
+        "weber": 0.9903,
+        "boundary_grad": 0.9272,
+        "non_flat": 0.5763,
+        "chroma_dev": 0.3815,
+        "silhouette_fit": 1.323,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "boundary_grad",
+          -2.4
+        ],
+        [
+          "highlight",
+          -0.77
+        ],
+        [
+          "edge_density",
+          -0.76
+        ]
+      ]
+    },
+    {
+      "stencil": 11,
+      "name": "M10_nuts_5",
+      "part_class": "M10_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 17,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 12,
+      "name": "M10_nuts_4",
+      "part_class": "M10_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 10,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 13,
+      "name": "M10_nuts_3",
+      "part_class": "M10_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 27,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 14,
+      "name": "M10_nuts_2",
+      "part_class": "M10_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 4,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 15,
+      "name": "M10_nuts_1",
+      "part_class": "M10_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 4,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 16,
+      "name": "M8_nuts_3",
+      "part_class": "M8_nuts",
+      "status": "PRESENT",
+      "confidence": 0.8253,
+      "visible_px": 6458,
+      "observability": "OBSERVABLE",
+      "peers_used": 0,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 0.4378,
+        "edge_density": 0.1323,
+        "rel_texture": 0.3833,
+        "highlight": 3.9017,
+        "weber": 1.5495,
+        "boundary_grad": 0.5998,
+        "non_flat": 0.2327,
+        "chroma_dev": 0.4769,
+        "silhouette_fit": 0.4936,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 17,
+      "name": "M8_nuts_6",
+      "part_class": "M8_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 7,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 18,
+      "name": "M8_nuts_5",
+      "part_class": "M8_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 5,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 19,
+      "name": "M8_nuts_4",
+      "part_class": "M8_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 4,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 20,
+      "name": "M8_nuts_1",
+      "part_class": "M8_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 24,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 21,
+      "name": "M8_nuts_2",
+      "part_class": "M8_nuts",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 4,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9328,
+      "visible_px": 20325,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.6016,
+        "edge_density": 0.3695,
+        "rel_texture": 1.1703,
+        "highlight": 2.7074,
+        "weber": 1.079,
+        "boundary_grad": 1.4296,
+        "non_flat": 0.5479,
+        "chroma_dev": 0.6359,
+        "silhouette_fit": 0.7763,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "highlight",
+          -0.6
+        ],
+        [
+          "edge_density",
+          -0.52
+        ],
+        [
+          "rel_struct",
+          -0.45
+        ]
+      ]
+    },
+    {
+      "stencil": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9104,
+      "visible_px": 24811,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 3.5521,
+        "edge_density": 0.6066,
+        "rel_texture": 2.5335,
+        "highlight": 8.0096,
+        "weber": 0.9223,
+        "boundary_grad": 1.9226,
+        "non_flat": 0.8126,
+        "chroma_dev": 2.0514,
+        "silhouette_fit": 1.5,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "weber",
+          1.16
+        ],
+        [
+          "boundary_grad",
+          2.23
+        ],
+        [
+          "edge_density",
+          3.79
+        ]
+      ]
+    },
+    {
+      "stencil": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9333,
+      "visible_px": 30677,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.3882,
+        "edge_density": 0.4039,
+        "rel_texture": 1.0105,
+        "highlight": 3.7097,
+        "weber": 0.534,
+        "boundary_grad": 1.4994,
+        "non_flat": 0.6932,
+        "chroma_dev": 1.349,
+        "silhouette_fit": 0.7908,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "rel_struct",
+          -1.36
+        ],
+        [
+          "rel_texture",
+          -0.86
+        ],
+        [
+          "weber",
+          -0.79
+        ]
+      ]
+    },
+    {
+      "stencil": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "ABSENT",
+      "confidence": 0.2535,
+      "visible_px": 31509,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "evidence inconclusive - manual review | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.6728,
+        "edge_density": 0.3079,
+        "rel_texture": 1.0097,
+        "highlight": 1.5329,
+        "weber": 0.266,
+        "boundary_grad": 1.0791,
+        "non_flat": 0.6179,
+        "chroma_dev": 1.3905,
+        "silhouette_fit": 0.4546,
+        "gold_ssim": 0.3317,
+        "gold_delta": 21.0,
+        "gold_changed_frac": 0.8874,
+        "gold_agreement": 0.0
+      },
+      "top_absence_drivers": [
+        [
+          "highlight",
+          -2.89
+        ],
+        [
+          "silhouette_fit",
+          -2.75
+        ],
+        [
+          "weber",
+          -1.81
+        ]
+      ]
+    },
+    {
+      "stencil": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9281,
+      "visible_px": 20165,
+      "observability": "OBSERVABLE",
+      "peers_used": 4,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 1.8121,
+        "edge_density": 0.4246,
+        "rel_texture": 1.5758,
+        "highlight": 3.6535,
+        "weber": 0.65,
+        "boundary_grad": 1.4508,
+        "non_flat": 0.6373,
+        "chroma_dev": 1.0117,
+        "silhouette_fit": 0.9897,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": [
+        [
+          "weber",
+          -0.19
+        ],
+        [
+          "boundary_grad",
+          -0.04
+        ],
+        [
+          "highlight",
+          0.28
+        ]
+      ]
+    },
+    {
+      "stencil": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9099,
+      "visible_px": 3080,
+      "observability": "MARGINAL",
+      "peers_used": 1,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 6.0,
+        "edge_density": 0.7439,
+        "rel_texture": 6.0,
+        "highlight": 19.4253,
+        "weber": 1.8462,
+        "boundary_grad": 2.4904,
+        "non_flat": 0.9325,
+        "chroma_dev": 2.575,
+        "silhouette_fit": 1.5,
+        "gold_ssim": 0.9999,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 0.9999
+      },
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 4,
+      "observability": "OCCLUDED",
+      "peers_used": 0,
+      "reason": "occluded - no coherent visible region",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 0,
+      "observability": "NOT_IN_VIEW",
+      "peers_used": 0,
+      "reason": "outside camera view / fully hidden",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 0,
+      "observability": "NOT_IN_VIEW",
+      "peers_used": 0,
+      "reason": "outside camera view / fully hidden",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "NOT_OBSERVABLE",
+      "confidence": null,
+      "visible_px": 0,
+      "observability": "NOT_IN_VIEW",
+      "peers_used": 0,
+      "reason": "outside camera view / fully hidden",
+      "cues": {},
+      "top_absence_drivers": []
+    },
+    {
+      "stencil": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "part_class": "hex nut style 1 gradeab_iso-7_BRep",
+      "status": "PRESENT",
+      "confidence": 0.9203,
+      "visible_px": 5572,
+      "observability": "OBSERVABLE",
+      "peers_used": 1,
+      "reason": "appearance consistent with a fitted component | golden-reference differential applied",
+      "cues": {
+        "rel_struct": 3.477,
+        "edge_density": 0.6256,
+        "rel_texture": 2.3001,
+        "highlight": 9.218,
+        "weber": 1.9524,
+        "boundary_grad": 6.0,
+        "non_flat": 0.8764,
+        "chroma_dev": 0.2698,
+        "silhouette_fit": 1.5,
+        "gold_ssim": 1.0,
+        "gold_delta": 0.0,
+        "gold_changed_frac": 0.0,
+        "gold_agreement": 1.0
+      },
+      "top_absence_drivers": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+stencil,name,class,status,confidence,visible_px,observability,reason
+1,side_cover,side_cover,NOT_OBSERVABLE,,148,OCCLUDED,occluded - no coherent visible region
+2,box,box,PRESENT,0.7672,2672862,OBSERVABLE,appearance consistent with a fitted component
+3,slanted_plate,slanted_plate,NOT_OBSERVABLE,,11,OCCLUDED,occluded - no coherent visible region
+4,small_washer_2,small_washer,NOT_OBSERVABLE,,20,OCCLUDED,occluded - no coherent visible region
+5,small_washer_1,small_washer,NOT_OBSERVABLE,,29,OCCLUDED,occluded - no coherent visible region
+6,large_washer_5,large_washer,PRESENT,0.8568,13845,OBSERVABLE,appearance consistent with a fitted component
+7,large_washer_4,large_washer,PRESENT,0.718,25268,OBSERVABLE,appearance consistent with a fitted component
+8,large_washer_3,large_washer,PRESENT,0.6121,12406,OBSERVABLE,appearance consistent with a fitted component
+9,large_washer_2,large_washer,PRESENT,0.8671,17029,OBSERVABLE,appearance consistent with a fitted component
+10,large_washer_1,large_washer,PRESENT,0.8403,23453,OBSERVABLE,appearance consistent with a fitted component
+11,M10_nuts_5,M10_nuts,NOT_OBSERVABLE,,17,OCCLUDED,occluded - no coherent visible region
+12,M10_nuts_4,M10_nuts,NOT_OBSERVABLE,,10,OCCLUDED,occluded - no coherent visible region
+13,M10_nuts_3,M10_nuts,NOT_OBSERVABLE,,27,OCCLUDED,occluded - no coherent visible region
+14,M10_nuts_2,M10_nuts,NOT_OBSERVABLE,,4,OCCLUDED,occluded - no coherent visible region
+15,M10_nuts_1,M10_nuts,NOT_OBSERVABLE,,4,OCCLUDED,occluded - no coherent visible region
+16,M8_nuts_3,M8_nuts,PRESENT,0.6118,6458,OBSERVABLE,appearance consistent with a fitted component
+17,M8_nuts_6,M8_nuts,NOT_OBSERVABLE,,7,OCCLUDED,occluded - no coherent visible region
+18,M8_nuts_5,M8_nuts,NOT_OBSERVABLE,,5,OCCLUDED,occluded - no coherent visible region
+19,M8_nuts_4,M8_nuts,NOT_OBSERVABLE,,4,OCCLUDED,occluded - no coherent visible region
+20,M8_nuts_1,M8_nuts,NOT_OBSERVABLE,,24,OCCLUDED,occluded - no coherent visible region
+21,M8_nuts_2,M8_nuts,NOT_OBSERVABLE,,4,OCCLUDED,occluded - no coherent visible region
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.8473,20326,OBSERVABLE,appearance consistent with a fitted component
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.8007,24813,OBSERVABLE,appearance consistent with a fitted component
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.8533,30676,OBSERVABLE,appearance consistent with a fitted component
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,hex nut style 1 gradeab_iso-7_BRep,UNCERTAIN,0.5797,31509,OBSERVABLE,evidence inconclusive - manual review
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.8427,20163,OBSERVABLE,appearance consistent with a fitted component
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.7997,3080,MARGINAL,appearance consistent with a fitted component
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,hex nut style 1 gradeab_iso-7_BRep,NOT_OBSERVABLE,,4,OCCLUDED,occluded - no coherent visible region
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,hex nut style 1 gradeab_iso-7_BRep,NOT_OBSERVABLE,,0,NOT_IN_VIEW,outside camera view / fully hidden
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,hex nut style 1 gradeab_iso-7_BRep,NOT_OBSERVABLE,,0,NOT_IN_VIEW,outside camera view / fully hidden
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,hex nut style 1 gradeab_iso-7_BRep,NOT_OBSERVABLE,,0,NOT_IN_VIEW,outside camera view / fully hidden
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,hex nut style 1 gradeab_iso-7_BRep,PRESENT,0.823,5573,OBSERVABLE,appearance consistent with a fitted component
